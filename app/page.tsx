@@ -1,3 +1,5 @@
+import AuthCtas from "@/components/AuthCtas";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-white to-slate-50 text-slate-900">
@@ -42,10 +44,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-2xl font-semibold mb-4">Ready to shorten your first link?</h2>
           <p className="text-slate-600 mb-6">Sign up or sign in to create links, view analytics, and manage your workspace.</p>
-          <div className="flex justify-center gap-4">
-            <a href="/sign-up" className="bg-emerald-600 text-white px-6 py-3 rounded-md">Sign up</a>
-            <a href="/sign-in" className="border border-slate-200 px-6 py-3 rounded-md">Sign in</a>
-          </div>
+          <AuthCtas />
         </div>
       </section>
     </main>
