@@ -1,8 +1,9 @@
 # UI Design Guidelines
 
-## Purpose
-
-Quick UI design conventions for the project to ensure consistency and accessibility.
+---
+description: Quick UI design conventions for the project to ensure consistency and accessibility.
+applyTo: **/*.tsx, **/*.ts
+---
 
 ## Principles
 

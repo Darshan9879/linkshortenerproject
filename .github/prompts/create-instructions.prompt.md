@@ -1,6 +1,6 @@
 ---
 name: create-instructions
-agent: instructions generator agent
+agent: instructions-generator agent
 ---
 
 <!-- Tip: Use /create-prompt in chat to generate content with agent assistance -->

@@ -1,14 +1,14 @@
 # Auth and Protected Routes (Clerk)
 
-## Description
-
-This document describes how authentication and protected routes are handled in the app.
+---
+description: This file describes how authentication and protected routes are handled in the app.
+---
 
 ## Guidelines
 
 - **Auth provider:** All authentication must be handled exclusively by Clerk. Do not add or rely on other auth methods.
 - **Protected route:** The `/dashboard` page is a protected route and requires users to be signed in.
-- **Redirect behavior:** When an unauthenticated user tries to access the homepage (`/`), redirect them to `/dashboard` (which will require sign-in).
+- **Redirect behavior:** When an unauthenticated user tries to access the `/dashboard` page, redirect them to the homepage (`/`) (which will trigger sign-in).
 - **Sign-in / Sign-up UI:** Always launch Clerk sign-in and sign-up flows via Clerk modals (do not implement custom standalone forms).
 
 ## Implementation notes

@@ -1,8 +1,8 @@
 # Architecture Overview
 
-## Purpose
-
-Concise architecture guidance for this project stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Clerk, Drizzle ORM, and Neon.
+---
+description: Concise architecture guidance for this project stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Clerk, Drizzle ORM, and Neon.
+---
 
 ## Audience
 
